@@ -1,4 +1,4 @@
-The `main` branch follows the official Livox SDK2 `master` and includes upstream pull requests I use in my day-to-day work. See [the official Livox branch](https://github.com/Livox-SDK/Livox-SDK2/tree/master) and [6. Merged PRs](#6-merged-prs).
+I use `develop` for my own projects. It includes `main` and changes I am trying before deciding whether to keep them.
 
 # 1. Introduction
 
@@ -35,7 +35,7 @@ Livox SDK2 communication protocol opens to all users. It is the communication pr
 
 * Tools:
   * compilers that support C++11
-  * cmake 3.0+
+  * CMake 3.10+
 
 * Arch:
   * x86
@@ -44,7 +44,7 @@ Livox SDK2 communication protocol opens to all users. It is the communication pr
 
 1. Dependencies:
 
-* [CMake 3.0.0+](https://cmake.org/)
+* [CMake 3.10+](https://cmake.org/)
 * gcc 4.8.1+
 
 2. Install the **CMake** using apt:
@@ -79,7 +79,7 @@ $ sudo rm -rf /usr/local/include/livox_lidar_*
 1. Dependencies:
 
 * Visual Studio 2019
-* [CMake 3.0.0+](https://cmake.org/)
+* [CMake 3.10+](https://cmake.org/)
 
 2. Preparation:
 
