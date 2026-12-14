@@ -318,3 +318,4 @@ You can get support from Livox via:
 # 6. Merged PRs
 
 - [#134](https://github.com/Livox-SDK/Livox-SDK2/pull/134): Returns an error when the SDK cannot open its JSON configuration file.
+- [#139](https://github.com/Livox-SDK/Livox-SDK2/pull/139): Releases sockets and threads when SDK initialization fails so the application can retry.
