@@ -1,3 +1,5 @@
+The `main` branch follows the official Livox SDK2 `master` and includes upstream pull requests I use in my day-to-day work. See [the official Livox branch](https://github.com/Livox-SDK/Livox-SDK2/tree/master) and [6. Merged PRs](#6-merged-prs).
+
 # 1. Introduction
 
 Livox SDK2 is a software development kit designed for all Livox lidars such as HAP and Mid-360. It is developed based on C/C++ following Livox SDK2 Communication Protocol, and provides easy-to-use C style APIs. With the Livox SDK2, users can quickly connect to the Livox Lidars and receive point cloud data.
@@ -313,3 +315,6 @@ You can get support from Livox via:
 * Send an email to cs@livoxtech.com, appended with detailed description for your problem and your setup;
 * Raise a github issue
 
+# 6. Merged PRs
+
+- [#134](https://github.com/Livox-SDK/Livox-SDK2/pull/134): Returns an error when the SDK cannot open its JSON configuration file.
